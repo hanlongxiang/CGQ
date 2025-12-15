@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="韩龙翔的个人简历 - 全栈开发工程师，3年经验，擅长React、Node.js和云原生技术">
+    <meta name="keywords" content="个人简历,全栈开发,React,Node.js,Web开发,前端,后端,韩龙翔">
+    <title>韩龙翔 - 全栈开发工程师 | 个人简历</title>
+    <link rel="stylesheet" href="resume.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📄</text></svg>">
+</head>
+<body>
+    <!-- 导航栏和功能控制 -->
+    <nav class="top-nav">
+        <div class="nav-container">
+            <div class="nav-left">
+                <span class="nav-brand">📄 个人简历</span>
+            </div>
+            <div class="nav-right">
+                <button id="printBtn" class="nav-btn" title="打印简历">
+                    <i class="fas fa-print"></i>
+                    <span>打印</span>
+                </button>
+                <button id="themeToggle" class="nav-btn" title="切换主题">
+                    <i class="fas fa-moon"></i>
+                    <span>暗色</span>
+                </button>
+                <button id="langToggle" class="nav-btn" title="切换语言">
+                    <i class="fas fa-language"></i>
+                    <span>EN</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+    
+    <div class="container">
+        <header class="header">
+            <div class="profile-section">
+                <div class="profile-info">
+                    <h1 class="name">韩龙翔</h1>
+                    <h2 class="title">全栈开发工程师</h2>
+                    <p class="summary">拥有3年全栈开发经验，专注于构建高性能、可扩展的Web应用。擅长React、Node.js和云原生技术。</p>
+                </div>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>hanlongxiang@example.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+86 138 1234 5678</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>北京市昌平区</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-github"></i>
+                        <span>github.com/zhangsan</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-linkedin"></i>
+                        <span>linkedin.com/in/zhangsan</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="content-grid">
+                <section class="section">
+                    <h3 class="section-title">
+                        <i class="fas fa-briefcase"></i>
+                        工作经历
+                    </h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-header">
+                                <h4>高级全栈工程师</h4>
+                                <span class="company">科技公司 · 北京</span>
+                                <span class="date">2023年1月 - 2025年12月</span>
+                            </div>
+                            <ul class="timeline-details">
+                                <li>领导开发团队构建微服务架构的电商平台，提升系统性能40%</li>
+                                <li>设计和实现React前端应用，优化用户体验和页面加载速度</li>
+                                <li>使用Node.js和Express构建RESTful API，支持日活用户10万+</li>
+                                <li>实施CI/CD流程，自动化测试和部署流程</li>
+                            </ul>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-header">
+                                <h4>前端开发工程师</h4>
+                                <span class="company">互联网公司 · 上海</span>
+                                <span class="date">2023年1月 - 2023年12月</span>
+                            </div>
+                            <ul class="timeline-details">
+                                <li>开发响应式Web应用，支持移动端和桌面端</li>
+                                <li>与设计团队合作，实现像素级还原的设计稿</li>
+                                <li>优化前端性能，减少首屏加载时间30%</li>
+                                <li>参与代码审查和技术文档编写</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="section">
+                    <h3 class="section-title">
+                        <i class="fas fa-graduation-cap"></i>
+                        教育背景
+                    </h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-header">
+                                <h4>计算机科学 硕士</h4>
+                                <span class="company">清华大学</span>
+                                <span class="date">2021年9月 - 2023年6月</span>
+                            </div>
+                            <ul class="timeline-details">
+                                <li>GPA: 3.8/4.0</li>
+                                <li>研究方向：分布式系统与云计算</li>
+                                <li>优秀毕业生，发表学术论文2篇</li>
+                            </ul>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-header">
+                                <h4>软件工程 学士</h4>
+                                <span class="company">北京邮电大学</span>
+                                <span class="date">2017年9月 - 2021年6月</span>
+                            </div>
+                            <ul class="timeline-details">
+                                <li>GPA: 3.7/4.0</li>
+                                <li>学生会技术部部长</li>
+                                <li>获得国家奖学金</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="section">
+                    <h3 class="section-title">
+                        <i class="fas fa-code"></i>
+                        技能专长
+                    </h3>
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <h4>前端技术</h4>
+                            <div class="skill-bars">
+                                <div class="skill-item">
+                                    <span class="skill-name">React</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-level" data-level="90"></div>
+                                    </div>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">TypeScript</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-level" data-level="85"></div>
+                                    </div>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">Vue.js</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-level" data-level="75"></div>
+                                    </div>
+                                    <span class="skill-percent">75%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h4>后端技术</h4>
+                            <div class="skill-bars">
+                                <div class="skill-item">
+                                    <span class="skill-name">Node.js</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-level" data-level="88"></div>
+                                    </div>
+                                    <span class="skill-percent">88%</span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">Python</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-level" data-level="80"></div>
+                                    </div>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">MySQL</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-level" data-level="85"></div>
+                                    </div>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h4>开发工具</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Git</span>
+                                <span class="skill-tag">Docker</span>
+                                <span class="skill-tag">AWS</span>
+                                <span class="skill-tag">Jenkins</span>
+                                <span class="skill-tag">VS Code</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h4>语言能力</h4>
+                            <div class="skill-bars">
+                                <div class="skill-item">
+                                    <span class="skill-name">中文 (母语)</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-level" data-level="100"></div>
+                                    </div>
+                                    <span class="skill-percent">100%</span>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">英语</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-level" data-level="85"></div>
+                                    </div>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="section">
+                    <h3 class="section-title">
+                        <i class="fas fa-project-diagram"></i>
+                        项目经验
+                    </h3>
+                    <div class="projects">
+                        <div class="project-item">
+                            <div class="project-header">
+                                <h4>电商平台微服务架构</h4>
+                                <span class="project-tech">React · Node.js · Docker · AWS</span>
+                            </div>
+                            <p class="project-description">设计和开发基于微服务架构的B2C电商平台，支持高并发订单处理，日处理订单量达5万+。</p>
+                            <div class="project-highlights">
+                                <span>性能提升40%</span>
+                                <span>支持10万+日活用户</span>
+                                <span>99.9%系统可用性</span>
+                            </div>
+                        </div>
+                        <div class="project-item">
+                            <div class="project-header">
+                                <h4>企业级数据可视化平台</h4>
+                                <span class="project-tech">Vue.js · Python · D3.js · PostgreSQL</span>
+                            </div>
+                            <p class="project-description">开发实时数据分析和可视化平台，为企业提供数据驱动的决策支持。</p>
+                            <div class="project-highlights">
+                                <span>实时数据更新</span>
+                                <span>支持20+数据源</span>
+                                <span>自定义报表生成</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 新增：证书和成就 -->
+                <section class="section">
+                    <h3 class="section-title">
+                        <i class="fas fa-award"></i>
+                        证书和成就
+                    </h3>
+                    <div class="certificates">
+                        <div class="certificate-item">
+                            <div class="certificate-icon">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <div class="certificate-content">
+                                <h4>AWS Certified Solutions Architect</h4>
+                                <span class="certificate-org">Amazon Web Services</span>
+                                <span class="certificate-date">2024年8月</span>
+                                <p class="certificate-desc">认证编号: AWS-987654321</p>
+                            </div>
+                        </div>
+                        <div class="certificate-item">
+                            <div class="certificate-icon">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <div class="certificate-content">
+                                <h4>React Professional Certification</h4>
+                                <span class="certificate-org">Meta (Facebook)</span>
+                                <span class="certificate-date">2023年11月</span>
+                                <p class="certificate-desc">高级React开发技能认证</p>
+                            </div>
+                        </div>
+                        <div class="certificate-item">
+                            <div class="certificate-icon">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <div class="certificate-content">
+                                <h4>优秀开源贡献者</h4>
+                                <span class="certificate-org">GitHub</span>
+                                <span class="certificate-date">2024年</span>
+                                <p class="certificate-desc">为多个开源项目贡献代码，获得社区认可</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>最后更新: 2025年12月</p>
+            <p>© 2025 张三 · 个人简历</p>
+        </footer>
+    </div>
+
+    <!-- JavaScript交互功能 -->
+    <script>
+        // 打印功能
+        document.getElementById('printBtn').addEventListener('click', function() {
+            window.print();
+        });
+
+        // 主题切换功能
+        const themeToggle = document.getElementById('themeToggle');
+        themeToggle.addEventListener('click', function() {
+            document.body.classList.toggle('dark-mode');
+            const isDark = document.body.classList.contains('dark-mode');
+            this.querySelector('i').className = isDark ? 'fas fa-sun' : 'fas fa-moon';
+            this.querySelector('span').textContent = isDark ? '亮色' : '暗色';
+        });
+
+        // 语言切换功能（示例）
+        document.getElementById('langToggle').addEventListener('click', function() {
+            const currentLang = this.querySelector('span').textContent;
+            const newLang = currentLang === 'EN' ? '中' : 'EN';
+            this.querySelector('span').textContent = newLang;
+            
+            // 这里可以添加实际的语言切换逻辑
+            alert('语言切换功能：' + (newLang === 'EN' ? '切换到英文' : '切换到中文'));
+        });
+
+        // 技能进度条动画
+        document.addEventListener('DOMContentLoaded', function() {
+            const skillLevels = document.querySelectorAll('.skill-level');
+            skillLevels.forEach(skill => {
+                const level = skill.getAttribute('data-level');
+                skill.style.width = '0%';
+                
+                // 延迟动画，确保页面加载完成
+                setTimeout(() => {
+                    skill.style.width = level + '%';
+                }, 300);
+            });
+        });
+
+        // 平滑滚动到锚点
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // 复制邮箱功能
+        document.querySelectorAll('.contact-item').forEach(item => {
+            if(item.textContent.includes('@')) {
+                item.style.cursor = 'pointer';
+                item.title = '点击复制邮箱';
+                item.addEventListener('click', function() {
+                    const email = this.querySelector('span').textContent;
+                    navigator.clipboard.writeText(email).then(() => {
+                        const originalText = this.querySelector('span').textContent;
+                        this.querySelector('span').textContent = '已复制！';
+                        setTimeout(() => {
+                            this.querySelector('span').textContent = originalText;
+                        }, 2000);
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+</html>
